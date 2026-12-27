@@ -18,4 +18,8 @@ curl -L -u "${ACCOUNT_ID}:${LICENSE_KEY}" "https://download.maxmind.com/geoip/da
   mkdir -p /usr/share/GeoIP &&
   mv GeoLite2-City_*/GeoLite2-City.mmdb /usr/share/GeoIP/GeoLite2-City.mmdb
 
+curl -L -u "${ACCOUNT_ID}:${LICENSE_KEY}" "https://download.maxmind.com/geoip/databases/GeoLite2-Country/download?suffix=tar.gz" | tar -zxv &&
+  mkdir -p /usr/share/GeoIP &&
+  mv GeoLite2-Country_*/GeoLite2-Country.mmdb /usr/share/GeoIP/GeoLite2-Country.mmdb
+
 cp -r /usr/share/GeoIP/* /maxmind
