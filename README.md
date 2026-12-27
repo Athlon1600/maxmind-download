@@ -9,6 +9,7 @@ Dockerized script for downloading MaxMind databases:
 
 - GeoLite2-ASN.mmdb
 - GeoLite2-City.mmdb
+- GeoLite2-Country.mmdb
 
 ## Usage
 
@@ -19,7 +20,7 @@ Replace credentials with your own, and then run:
 
 ```shell
 docker pull athlon1600/maxmind-download:latest
-docker run --rm -v /usr/share/GeoIP:/maxmind -e ACCOUNT_ID=xxx -e LICENSE_KEY=xxx maxmind-download
+docker run --rm -v /usr/share/GeoIP:/maxmind -e ACCOUNT_ID=xxx -e LICENSE_KEY=xxx athlon1600/maxmind-download
 ```
 
 :heavy_check_mark: Database files will be downloaded to `/usr/share/GeoIP` directory.
@@ -34,6 +35,7 @@ https://support.maxmind.com/hc/en-us/articles/4408216129947-Download-and-Update-
 ```text
 https://github.com/Athlon1600/maxmind-download/raw/master/databases/GeoLite2-ASN.mmdb
 https://github.com/Athlon1600/maxmind-download/raw/master/databases/GeoLite2-City.mmdb
+https://github.com/Athlon1600/maxmind-download/raw/master/databases/GeoLite2-Country.mmdb
 ```
 
 jsDelivr CDN:
@@ -41,6 +43,7 @@ jsDelivr CDN:
 ```text
 https://cdn.jsdelivr.net/gh/athlon1600/maxmind-download@master/databases/GeoLite2-ASN.mmdb
 https://cdn.jsdelivr.net/gh/athlon1600/maxmind-download@master/databases/GeoLite2-City.mmdb
+https://cdn.jsdelivr.net/gh/athlon1600/maxmind-download@master/databases/GeoLite2-Country.mmdb
 ```
 
 ## License
